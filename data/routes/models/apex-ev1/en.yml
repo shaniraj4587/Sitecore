@@ -1,0 +1,28 @@
+id: vehicle-page-apex-ev1
+
+fields:
+  pageTitle: Apex EV-1 Sedan — Specs & Overview
+
+placeholders:
+  jss-main:
+    - componentName: VehicleDetail
+      fields:
+        modelName: Apex EV-1 Sedan
+        tagline: Flagship long-range electric luxury sedan.
+        price: From $64,900
+        range: 520 miles
+        acceleration: 2.6 sec
+        drivetrain: Dual-Motor AWD
+        description: |
+          <p>The Apex EV-1 combines whisper-quiet cabin acoustics with class-leading aerodynamic efficiency (0.19 Cd) and 350 kW fast charging.</p>
+          <ul>
+            <li>10–80% charge in 18 minutes</li>
+            <li>Panoramic electrochromic glass roof</li>
+            <li>Over-the-air (OTA) autonomous driving updates</li>
+          </ul>
+        vehicleImage:
+          src: /data/media/img/apex-hero-car.svg
+          alt: Apex EV-1 Sedan
+        backLink:
+          href: /models
+          text: ← Back to All Models

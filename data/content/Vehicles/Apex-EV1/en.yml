@@ -10,5 +10,5 @@ fields:
     src: /data/media/img/apex-hero-car.svg
     alt: Apex EV-1 Sedan
   detailsLink:
-    href: /models
+    href: /models/apex-ev1
     text: View Specs

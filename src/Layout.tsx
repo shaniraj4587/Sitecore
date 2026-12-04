@@ -37,14 +37,18 @@ const Layout = ({ layoutData, headLinks }: LayoutProps): JSX.Element => {
 
       <Navigation />
       {/* root placeholder for the app, which we add components to using route data */}
-      <div className="container">
+      <main className="container">
         {route && (
           <Placeholder
             name="jss-main"
             rendering={route}
           />
         )}
-      </div>
+      </main>
+      <footer className="container border-top mt-5 py-4 text-muted small d-flex justify-content-between">
+        <span>© 2026 Apex Motors</span>
+        <span>Powered by Sitecore JSS &amp; Next.js (Disconnected Mode)</span>
+      </footer>
     </>
   );
 };

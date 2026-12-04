@@ -10,5 +10,5 @@ fields:
     src: /data/media/img/apex-hero-car.svg
     alt: Apex Terra SUV
   detailsLink:
-    href: /models
+    href: /models/apex-terra
     text: View Specs

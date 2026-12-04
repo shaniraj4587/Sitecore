@@ -1,0 +1,28 @@
+id: vehicle-page-apex-terra
+
+fields:
+  pageTitle: Apex Terra SUV — Specs & Overview
+
+placeholders:
+  jss-main:
+    - componentName: VehicleDetail
+      fields:
+        modelName: Apex Terra SUV
+        tagline: All-wheel-drive electric adventure SUV for any terrain.
+        price: From $72,500
+        range: 460 miles
+        acceleration: 3.2 sec
+        drivetrain: Tri-Motor Torque-Vectoring AWD
+        description: |
+          <p>Built for mountain passes and city streets alike, the Apex Terra offers adaptive air suspension, 14.5 inches of ground clearance, and 3-row seating.</p>
+          <ul>
+            <li>8,500 lbs towing capacity</li>
+            <li>Vehicle-to-Load (V2L) 9.6 kW power export</li>
+            <li>All-weather heat pump battery conditioning</li>
+          </ul>
+        vehicleImage:
+          src: /data/media/img/apex-hero-car.svg
+          alt: Apex Terra SUV
+        backLink:
+          href: /models
+          text: ← Back to All Models

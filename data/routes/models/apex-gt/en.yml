@@ -1,0 +1,28 @@
+id: vehicle-page-apex-gt
+
+fields:
+  pageTitle: Apex GT Coupe — Specs & Overview
+
+placeholders:
+  jss-main:
+    - componentName: VehicleDetail
+      fields:
+        modelName: Apex GT Coupe
+        tagline: Track-tuned dual-motor performance coupe.
+        price: From $89,000
+        range: 410 miles
+        acceleration: 1.9 sec
+        drivetrain: Track-Tuned Dual-Motor AWD
+        description: |
+          <p>Carbon-ceramic brakes, active rear aero, and 1,050 horsepower make the Apex GT our fastest production vehicle ever.</p>
+          <ul>
+            <li>205 mph top track speed</li>
+            <li>Carbon-fiber monocoque chassis</li>
+            <li>Integrated telemetry &amp; lap-timer HUD</li>
+          </ul>
+        vehicleImage:
+          src: /data/media/img/apex-hero-car.svg
+          alt: Apex GT Coupe
+        backLink:
+          href: /models
+          text: ← Back to All Models
