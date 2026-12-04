@@ -23,12 +23,21 @@ placeholders:
           - id: vehicle-apex-ev1
           - id: vehicle-apex-terra
           - id: vehicle-apex-gt
-    - componentName: ContentBlock
+    - componentName: TwoColumnSection
       fields:
-        heading: Why Choose Apex Motors?
-        content: |
-          <p>Welcome to your Sitecore JSS Car Company starter! Everything on this page is driven by <code>data/routes/en.yml</code> and shared items in <code>data/content/Vehicles/</code>.</p>
-          <ul>
-            <li><strong>HeroBanner</strong> renders the top hero from <code>src/components/HeroBanner.tsx</code>.</li>
-            <li><strong>FeaturedVehicles</strong> demonstrates Sitecore <em>ContentList</em> references—the same 3 vehicle items are reused on both <code>/</code> and <a href="/models">/models</a>.</li>
-          </ul>
+        heading: Ownership & Experience
+      placeholders:
+        jss-col-left:
+          - componentName: ContentBlock
+            fields:
+              heading: 0% APR Electric Financing
+              content: |
+                <p>Qualified buyers can lock in <strong>0% APR for 60 months</strong> plus an instant $7,500 EV credit.</p>
+                <p><a href="/models">Compare trims and pricing →</a></p>
+        jss-col-right:
+          - componentName: ContentBlock
+            fields:
+              heading: Book a Private Test Drive
+              content: |
+                <p>Visit any Apex Motors showroom and experience 1,050 hp electric performance in person.</p>
+                <p><a href="/test-drive">Reserve your slot →</a></p>
