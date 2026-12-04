@@ -1,4 +1,23 @@
-# in order to demonstrate translation on the Styleguide page, we need to have a stub on the homepage for that language.
-# this can be deleted safely if not using multiple languages.
-name: home
 id: home-page
+
+fields:
+  pageTitle: Apex Motors — Elektrisk Ydeevne
+
+placeholders:
+  jss-main:
+    - componentName: HeroBanner
+      fields:
+        title: Kør fremtiden i møde med Apex EV-1
+        description: |
+          <p>Nul udledning, <strong>835 km rækkevidde</strong> og 0–100 km/t på 2,6 sekunder.</p>
+        ctaLink:
+          href: /models
+          text: Se alle modeller
+        heroImage:
+          src: /data/media/img/apex-hero-car.svg
+          alt: Apex EV-1 Konceptbil
+    - componentName: ContentBlock
+      fields:
+        heading: Velkommen til Apex Motors Danmark
+        content: |
+          <p>Denne side serveres på dansk via <code>data/routes/da-DK.yml</code> og oversatte navigationsord fra <code>data/dictionary/da-DK.yml</code>.</p>
