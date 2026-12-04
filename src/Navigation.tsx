@@ -19,6 +19,9 @@ const Navigation = (): JSX.Element => {
         <Link className="p-2 text-light text-decoration-none" href="/models">
           Models
         </Link>
+        <Link className="p-2 text-light text-decoration-none" href="/test-drive">
+          Test Drive
+        </Link>
         <Link className="p-2 text-secondary text-decoration-none" href="/styleguide">
           {t('Styleguide')}
         </Link>

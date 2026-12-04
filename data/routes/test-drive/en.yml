@@ -1,0 +1,15 @@
+id: test-drive-page
+
+fields:
+  pageTitle: Apex Motors — Book a Test Drive
+
+placeholders:
+  jss-main:
+    - componentName: TestDriveForm
+      fields:
+        heading: Book Your Apex Test Drive
+        subheading: |
+          <p>Experience instant electric torque firsthand at your nearest Apex Motors showroom.</p>
+        submitButtonText: Reserve Test Drive
+        successMessage: |
+          <p><strong>Reservation confirmed!</strong> Our concierge team will reach out shortly with showroom details.</p>
