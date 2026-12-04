@@ -1,0 +1,19 @@
+id: models-page
+
+fields:
+  pageTitle: Apex Motors — All Models
+
+placeholders:
+  jss-main:
+    - componentName: ContentBlock
+      fields:
+        heading: Apex Motors Lineup
+        content: |
+          <p>Compare our full electric lineup. Each card below pulls from shared Sitecore content items under <code>/data/content/Vehicles/</code>.</p>
+    - componentName: FeaturedVehicles
+      fields:
+        heading: 2026 Electric Lineup
+        vehicles:
+          - id: vehicle-apex-ev1
+          - id: vehicle-apex-terra
+          - id: vehicle-apex-gt

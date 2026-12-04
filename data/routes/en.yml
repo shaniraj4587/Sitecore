@@ -11,17 +11,24 @@ placeholders:
         description: |
           <p>Zero emissions, <strong>520-mile range</strong>, and 0–60 mph in 2.6 seconds. Engineered from the ground up for effortless performance.</p>
         ctaLink:
-          href: /styleguide
-          text: Explore Specs & Styleguide
+          href: /models
+          text: Explore All Models
         heroImage:
           src: /data/media/img/apex-hero-car.svg
           alt: Apex EV-1 Concept Car
+    - componentName: FeaturedVehicles
+      fields:
+        heading: Featured Vehicles
+        vehicles:
+          - id: vehicle-apex-ev1
+          - id: vehicle-apex-terra
+          - id: vehicle-apex-gt
     - componentName: ContentBlock
       fields:
         heading: Why Choose Apex Motors?
         content: |
-          <p>Welcome to your Sitecore JSS Car Company starter! Everything you see on this page is driven by <code>data/routes/en.yml</code>.</p>
+          <p>Welcome to your Sitecore JSS Car Company starter! Everything on this page is driven by <code>data/routes/en.yml</code> and shared items in <code>data/content/Vehicles/</code>.</p>
           <ul>
-            <li><strong>HeroBanner</strong> is your custom component defined in <code>sitecore/definitions/components/HeroBanner.sitecore.ts</code> and rendered by <code>src/components/HeroBanner.tsx</code>.</li>
-            <li><strong>ContentBlock</strong> is a built-in JSS component reused below it inside the same <code>jss-main</code> placeholder.</li>
+            <li><strong>HeroBanner</strong> renders the top hero from <code>src/components/HeroBanner.tsx</code>.</li>
+            <li><strong>FeaturedVehicles</strong> demonstrates Sitecore <em>ContentList</em> references—the same 3 vehicle items are reused on both <code>/</code> and <a href="/models">/models</a>.</li>
           </ul>

@@ -1,0 +1,14 @@
+id: vehicle-apex-ev1
+displayName: Apex EV-1 Sedan
+template: Vehicle-Template
+fields:
+  modelName: Apex EV-1 Sedan
+  tagline: Flagship long-range electric luxury sedan.
+  price: From $64,900
+  range: 520 mi range
+  vehicleImage:
+    src: /data/media/img/apex-hero-car.svg
+    alt: Apex EV-1 Sedan
+  detailsLink:
+    href: /models
+    text: View Specs

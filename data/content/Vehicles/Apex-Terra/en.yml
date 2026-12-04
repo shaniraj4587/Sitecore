@@ -1,0 +1,14 @@
+id: vehicle-apex-terra
+displayName: Apex Terra SUV
+template: Vehicle-Template
+fields:
+  modelName: Apex Terra SUV
+  tagline: All-wheel-drive electric adventure SUV for any terrain.
+  price: From $72,500
+  range: 460 mi range
+  vehicleImage:
+    src: /data/media/img/apex-hero-car.svg
+    alt: Apex Terra SUV
+  detailsLink:
+    href: /models
+    text: View Specs

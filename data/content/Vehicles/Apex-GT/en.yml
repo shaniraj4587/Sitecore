@@ -1,0 +1,14 @@
+id: vehicle-apex-gt
+displayName: Apex GT Coupe
+template: Vehicle-Template
+fields:
+  modelName: Apex GT Coupe
+  tagline: Track-tuned dual-motor performance coupe.
+  price: From $89,000
+  range: 410 mi range
+  vehicleImage:
+    src: /data/media/img/apex-hero-car.svg
+    alt: Apex GT Coupe
+  detailsLink:
+    href: /models
+    text: View Specs
