@@ -6,6 +6,8 @@ fields:
   tagline: All-wheel-drive electric adventure SUV for any terrain.
   price: From $72,500
   range: 460 mi range
+  acceleration: 3.2 sec (0–60)
+  drivetrain: Tri-Motor AWD
   vehicleImage:
     src: /data/media/img/apex-hero-car.svg
     alt: Apex Terra SUV

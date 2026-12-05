@@ -12,6 +12,8 @@ export default function VehicleTemplate(manifest: Manifest): void {
       { name: 'tagline', type: CommonFieldTypes.SingleLineText },
       { name: 'price', type: CommonFieldTypes.SingleLineText },
       { name: 'range', type: CommonFieldTypes.SingleLineText },
+      { name: 'acceleration', type: CommonFieldTypes.SingleLineText },
+      { name: 'drivetrain', type: CommonFieldTypes.SingleLineText },
       { name: 'vehicleImage', type: CommonFieldTypes.Image },
       { name: 'detailsLink', type: CommonFieldTypes.GeneralLink },
     ],

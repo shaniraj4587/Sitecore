@@ -1,0 +1,14 @@
+id: compare-page
+
+fields:
+  pageTitle: Apex Motors — Compare Models
+
+placeholders:
+  jss-main:
+    - componentName: VehicleComparison
+      fields:
+        heading: Compare Apex Electric Vehicles
+        vehicles:
+          - id: vehicle-apex-ev1
+          - id: vehicle-apex-terra
+          - id: vehicle-apex-gt

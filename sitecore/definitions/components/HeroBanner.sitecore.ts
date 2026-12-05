@@ -10,6 +10,7 @@ export default function HeroBanner(manifest: Manifest): void {
     name: 'HeroBanner',
     templateName: 'HeroBanner',
     icon: SitecoreIcon.WindowDialog,
+    params: ['theme'],
     fields: [
       { name: 'title', type: CommonFieldTypes.SingleLineText },
       { name: 'description', type: CommonFieldTypes.RichText },

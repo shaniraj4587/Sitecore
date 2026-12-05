@@ -6,6 +6,8 @@ fields:
   tagline: Track-tuned dual-motor performance coupe.
   price: From $89,000
   range: 410 mi range
+  acceleration: 1.9 sec (0–60)
+  drivetrain: Track Dual-Motor AWD
   vehicleImage:
     src: /data/media/img/apex-hero-car.svg
     alt: Apex GT Coupe

@@ -6,6 +6,8 @@ fields:
   tagline: Flagship long-range electric luxury sedan.
   price: From $64,900
   range: 520 mi range
+  acceleration: 2.6 sec (0–60)
+  drivetrain: Dual-Motor AWD
   vehicleImage:
     src: /data/media/img/apex-hero-car.svg
     alt: Apex EV-1 Sedan

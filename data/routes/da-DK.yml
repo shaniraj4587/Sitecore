@@ -6,6 +6,8 @@ fields:
 placeholders:
   jss-main:
     - componentName: HeroBanner
+      params:
+        theme: accent
       fields:
         title: Kør fremtiden i møde med Apex EV-1
         description: |
